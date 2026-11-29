@@ -1,4 +1,6 @@
 {
-  "alerted": {},
+  "alerted": {
+    "FIGHT_USDT": true
+  },
   "reset_time": 1795914155.3022203
 }
