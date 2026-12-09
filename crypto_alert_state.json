@@ -1,4 +1,6 @@
 {
-  "alerted": {},
+  "alerted": {
+    "IOTX_USDT": true
+  },
   "reset_time": 1796748724.4880285
 }
