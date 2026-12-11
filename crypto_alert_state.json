@@ -1,4 +1,6 @@
 {
-  "alerted": {},
-  "reset_time": 1796881198.2306986
+  "alerted": {
+    "AT_USDT": true
+  },
+  "reset_time": 1796986819.3198416
 }
