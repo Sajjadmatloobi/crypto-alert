@@ -1,4 +1,6 @@
 {
-  "alerted": {},
+  "alerted": {
+    "CLAWDE_USDT": true
+  },
   "reset_time": 1797103964.6172376
 }
