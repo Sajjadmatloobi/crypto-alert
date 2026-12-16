@@ -1,4 +1,6 @@
 {
-  "alerted": {},
-  "reset_time": 1797323600.8926337
+  "alerted": {
+    "CLO_USDT": true
+  },
+  "reset_time": 1797433778.4881485
 }
