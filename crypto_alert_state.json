@@ -1,4 +1,6 @@
 {
-  "alerted": {},
+  "alerted": {
+    "MAGMA_USDT": true
+  },
   "reset_time": 1798311928.2195547
 }
